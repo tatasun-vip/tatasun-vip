@@ -4,6 +4,8 @@ Hand-drawn Chinese blessing seals (福文) — 124 four-character blessings, pai
 
 **A wish, not a prediction.** → https://forerui.com
 
+**Manifesto · 宣言**: https://forerui.com/manifesto
+
 - Free New Year printable (email unlock): https://forerui.com/gift
 - Partner program — 30–50% commission on every sale, PayPal, $5 minimum: https://forerui.com/affiliates
 - **Cloud partners (contributors, commission-only, no equity)**: [PARTNERS.md](PARTNERS.md) · https://forerui.com/partners
