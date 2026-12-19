@@ -6,6 +6,7 @@ Hand-drawn Chinese blessing seals (福文) — 124 four-character blessings, pai
 
 - Free New Year printable (email unlock): https://forerui.com/gift
 - Partner program — 30–50% commission on every sale, PayPal, $5 minimum: https://forerui.com/affiliates
+- **Cloud partners (contributors, commission-only, no equity)**: [PARTNERS.md](PARTNERS.md) · https://forerui.com/partners
 - Open bilingual dataset of the 124 blessings: [chinese-blessing-seals](https://github.com/tatasun-vip/chinese-blessing-seals) · [chinese-four-character-blessings](https://github.com/tatasun-vip/chinese-four-character-blessings)
 - Agent tools: [fore-affiliate-mcp](https://github.com/tatasun-vip/fore-affiliate-mcp) · [fore-claude-plugin](https://github.com/tatasun-vip/fore-claude-plugin)
 
