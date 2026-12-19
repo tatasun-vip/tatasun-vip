@@ -24,6 +24,9 @@ A creator, newsletter writer, translator, developer or AI agent who helps others
 
 hello@forerui.com · https://forerui.com/affiliates · https://forerui.com/creators · https://forerui.com/partners
 
+The manifesto (why we publish openly): https://forerui.com/manifesto
+宣言（我们为何公开）：https://forerui.com/manifesto
+
 ## Open assets / 公开可验证的资产
 
 - 124 bilingual blessings (dataset): [chinese-blessing-seals](https://github.com/tatasun-vip/chinese-blessing-seals) · [chinese-four-character-blessings](https://github.com/tatasun-vip/chinese-four-character-blessings)
